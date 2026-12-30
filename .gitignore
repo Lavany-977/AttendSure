@@ -1,0 +1,47 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Testing and code coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Machine learning models
+*.pth
+*.pt
+*.onnx
+*.h5
+*.tflite
+
+# Private datasets and biometric information
+datasets/
+biometric_data/
+face_embeddings/
+uploads/
+
+# Log files
+*.log
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
